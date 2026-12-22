@@ -1,3 +1,9 @@
+"# ezenitacproject" 
+"# ezenitproject" 
+"# ezenitacproject" 
+"# ezenitacproject" 
+
+
 ### 내 컴퓨터의 git 저장소로 github 저장소를 초기화
 
 - 작업 폴터를 git 저장소로 초기화
